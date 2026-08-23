@@ -150,3 +150,26 @@
 ---
 
 [![roadmap.sh](https://api.roadmap.sh/v1-badge/wide/64b6dc78f24f2540481191f0?variant=dark)](https://roadmap.sh/befriend?u=64b6dc78f24f2540481191f0)
+
+## 📊 Kod İstatistikleri
+
+<!-- ceran-loc:start -->
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Hariç: ceran-loc
+
+| Dosya | Kod | Yorum | Boş | Toplam |
+|---:|---:|---:|---:|---:|
+| 44 | **1.708** | 149 | 414 | 2.271 |
+
+| Uzantı | Kod | Yorum | Boş | Dosya | Pay |
+|---|---:|---:|---:|---:|---:|
+| `.md` | 939 | 9 | 327 | 26 | %54 |
+| `.sh` | 295 | 93 | 50 | 7 | %17 |
+| `.py` | 247 | 40 | 33 | 1 | %14 |
+| `.json` | 159 | 0 | 0 | 2 | %9 |
+| `.example` | 40 | 0 | 0 | 3 | %2 |
+| `.yaml` | 13 | 5 | 1 | 2 | %0 |
+| `.yml` | 12 | 1 | 3 | 1 | %0 |
+| `.gitignore` | 2 | 1 | 0 | 1 | %0 |
+| `(uzantısız)` | 1 | 0 | 0 | 1 | %0 |
+<!-- ceran-loc:end -->
