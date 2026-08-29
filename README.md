@@ -102,50 +102,14 @@
 ### 📊 GitHub Stats
 
 <a href="http://www.github.com/hakanceran64">
-  <img src="https://github-readme-stats.vercel.app/api?username=hakanceran64&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="hakanceran64's GitHub stats" width="45%" />
+  <img src="https://streak-stats.demolab.com/?user=hakanceran64&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak" width="60%" />
 </a>
-
-<a href="http://www.github.com/hakanceran64">
-  <img src="https://streak-stats.demolab.com/?user=hakanceran64&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" width="45%" />
-</a>
-
-<a href="http://www.github.com/hakanceran64">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=hakanceran64&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" width="90%" />
-</a>
-
----
-
-### 📌 Top Repositories
-
-<div width="100%" align="center">
-  <a href="https://github.com/hakanceran64/C_Plus_Plus">
-    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=hakanceran64&repo=C_Plus_Plus&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-  <a href="https://github.com/hakanceran64/Dart">
-    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=hakanceran64&repo=Dart&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-  <br><br><br><br><br><br>
-  <a href="https://github.com/hakanceran64/Python">
-    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=hakanceran64&repo=Python&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-  <a href="https://github.com/hakanceran64/Java">
-    <img align="left" width="45%" src="https://github-readme-stats.vercel.app/api/pin/?username=hakanceran64&repo=Java&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en" />
-  </a>
-</div>
-
-<br><br><br><br><br><br><br>
 
 ---
 
 ### ⏱️ Coding Activity
 
-<a href="https://wakatime.com/@hakanceran">
-  <img align="left" src="https://github-readme-stats.vercel.app/api/wakatime?username=hakanceran" width="40%" />
-</a>
-
-<img align="left" src="https://wakatime.com/share/@hakanceran/36cd5f45-9fca-4c4d-a1e1-5a60e6185e26.png" width="50%" />
-
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://wakatime.com/share/@hakanceran/36cd5f45-9fca-4c4d-a1e1-5a60e6185e26.png" alt="WakaTime" width="60%" />
 
 ---
 
@@ -153,23 +117,54 @@
 
 ## 📊 Kod İstatistikleri
 
-<!-- ceran-loc:start -->
-> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
-> Hariç: ceran-loc
+<!-- ecosystem-stats:start -->
+> Kaynak: `ceran-loc 1.3.0` · git (`.gitignore` uygulandı) · 2026-08-29
+> Kapsam: **108 proje** — fork'lar ve upstream kopyaları sayılmaz, yalnız kendi yazdığım kod.
 
-| Dosya | Kod | Yorum | Boş | Toplam |
-|---:|---:|---:|---:|---:|
-| 44 | **1.708** | 149 | 414 | 2.271 |
+| Proje | Dosya | Kod | Yorum | Boş | Toplam |
+|---:|---:|---:|---:|---:|---:|
+| **108** | 21.739 | **2.197.226** | 143.098 | 450.648 | 2.790.972 |
 
-| Uzantı | Kod | Yorum | Boş | Dosya | Pay |
-|---|---:|---:|---:|---:|---:|
-| `.md` | 939 | 9 | 327 | 26 | %54 |
-| `.sh` | 295 | 93 | 50 | 7 | %17 |
-| `.py` | 247 | 40 | 33 | 1 | %14 |
-| `.json` | 159 | 0 | 0 | 2 | %9 |
-| `.example` | 40 | 0 | 0 | 3 | %2 |
-| `.yaml` | 13 | 5 | 1 | 2 | %0 |
-| `.yml` | 12 | 1 | 3 | 1 | %0 |
-| `.gitignore` | 2 | 1 | 0 | 1 | %0 |
-| `(uzantısız)` | 1 | 0 | 0 | 1 | %0 |
-<!-- ceran-loc:end -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-split-dark.svg">
+  <img alt="Satırların dağılımı" src="assets/stats-split-light.svg" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-langs-dark.svg">
+  <img alt="Kod dilleri" src="assets/stats-langs-light.svg" width="100%">
+</picture>
+
+<details>
+<summary><b>Dosya türü bazlı tam döküm</b></summary>
+
+| Tür | Kategori | Satır | Dosya | Pay |
+|---|---|---:|---:|---:|
+| `.md` | doküman | 1.013.412 | 9.186 | %46 |
+| `.txt` | doküman | 275.563 | 4.115 | %12 |
+| `.css` | kod | 114.649 | 174 | %5 |
+| `.js` | kod | 107.100 | 202 | %4 |
+| `.json` | veri | 77.262 | 1.018 | %3 |
+| `.go` | kod | 67.072 | 525 | %3 |
+| `.tsx` | kod | 64.106 | 624 | %2 |
+| `.py` | kod | 62.457 | 418 | %2 |
+| `.ts` | kod | 53.275 | 678 | %2 |
+| `.h` | kod | 50.655 | 168 | %2 |
+| `.dart` | kod | 41.920 | 503 | %1 |
+| `.sh` | kod | 33.815 | 743 | %1 |
+| `.html` | kod | 32.053 | 70 | %1 |
+| `.csv` | veri | 31.732 | 25 | %1 |
+| `.cpp` | kod | 20.598 | 290 | %0 |
+| `(uzantısız)` | diğer | 20.253 | 367 | %0 |
+| `.psd` | diğer | 19.982 | 2 | %0 |
+| `.astro` | kod | 11.256 | 83 | %0 |
+| `.pdb` | diğer | 10.720 | 1 | %0 |
+| `.jsx` | kod | 10.469 | 51 | %0 |
+| `.svg` | veri | 10.284 | 806 | %0 |
+| `.scss` | kod | 10.062 | 50 | %0 |
+| `.pbxproj` | veri | 8.523 | 13 | %0 |
+| `.mjs` | kod | 3.206 | 27 | %0 |
+| `.yml` | veri | 2.959 | 100 | %0 |
+
+</details>
+<!-- ecosystem-stats:end -->
