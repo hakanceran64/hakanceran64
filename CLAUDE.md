@@ -7,7 +7,7 @@
 ## Özet
 
 - **Teknoloji:** Markdown / doküman — üretim kodu yok
-- **Çalışma dizini:** `/Users/ceran/Backup/GitHub/hakanceran64`
+- **Çalışma dizini:** `/Users/ceran/Backup/GitHub/hakanceran64/hakanceran64`
 - **Ekosistem profili:** docs-only
 
 - Son commit: 2026-05-04 · Commit sayısı: 58 · Remote: gitlab, origin
