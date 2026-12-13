@@ -33,7 +33,7 @@
 <br>
 
 <a href="https://x.com/hakanceran64" target="_blank" rel="noreferrer">
-<img src="https://img.shields.io/twitter/follow/hakanceran64?logo=x&label=Follow&style=for-the-badge&color=0891b2&labelColor=1c1917" alt="Follow on X" /></a>
+<img src="https://img.shields.io/badge/Follow-@hakanceran64-0891b2?style=for-the-badge&logo=x&labelColor=1c1917" alt="Follow on X" /></a>
 
 <a href="https://www.github.com/hakanceran64" target="_blank" rel="noreferrer">
 <img src="https://img.shields.io/github/followers/hakanceran64?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
