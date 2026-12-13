@@ -149,12 +149,12 @@
 ## 📊 Kod İstatistikleri
 
 <!-- ecosystem-stats:start -->
-> Kaynak: `ceran-loc 1.3.0` · git (`.gitignore` uygulandı) · 2026-08-29
-> Kapsam: **108 proje** — fork'lar ve upstream kopyaları sayılmaz, yalnız kendi yazdığım kod.
+> Kaynak: `ceran-loc 1.3.0` · git (`.gitignore` uygulandı) · 2026-12-13
+> Kapsam: **159 proje** — fork'lar ve upstream kopyaları sayılmaz, yalnız kendi yazdığım kod.
 
 | Proje | Dosya | Kod | Yorum | Boş | Toplam |
 |---:|---:|---:|---:|---:|---:|
-| **108** | 21.638 | **2.071.763** | 92.564 | 434.430 | 2.598.757 |
+| **159** | 69.018 | **3.861.955** | 143.685 | 635.060 | 4.640.700 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-split-dark.svg">
@@ -171,31 +171,31 @@
 
 | Tür | Kategori | Satır | Dosya | Pay |
 |---|---|---:|---:|---:|
-| `.md` | doküman | 1.013.412 | 9.186 | %48 |
-| `.txt` | doküman | 275.563 | 4.115 | %13 |
-| `.js` | kod | 82.243 | 186 | %3 |
-| `.json` | veri | 75.947 | 975 | %3 |
-| `.go` | kod | 67.072 | 525 | %3 |
-| `.tsx` | kod | 64.106 | 624 | %3 |
-| `.py` | kod | 62.457 | 418 | %3 |
-| `.ts` | kod | 53.275 | 678 | %2 |
-| `.h` | kod | 50.655 | 168 | %2 |
-| `.dart` | kod | 41.920 | 503 | %2 |
-| `.sh` | kod | 33.815 | 743 | %1 |
-| `.html` | kod | 32.053 | 70 | %1 |
-| `.csv` | veri | 31.732 | 25 | %1 |
-| `.css` | kod | 23.367 | 134 | %1 |
-| `.cpp` | kod | 20.598 | 290 | %0 |
-| `(uzantısız)` | diğer | 20.253 | 367 | %0 |
-| `.psd` | diğer | 19.982 | 2 | %0 |
-| `.astro` | kod | 11.256 | 83 | %0 |
-| `.pdb` | diğer | 10.720 | 1 | %0 |
+| `.md` | doküman | 1.452.724 | 10.399 | %37 |
+| `.txt` | doküman | 627.516 | 40.226 | %16 |
+| `.json` | veri | 500.630 | 2.128 | %12 |
+| `.go` | kod | 187.184 | 1.181 | %4 |
+| `.ts` | kod | 172.706 | 2.080 | %4 |
+| `.py` | kod | 168.807 | 1.163 | %4 |
+| `.tsx` | kod | 147.340 | 1.154 | %3 |
+| `.pen` | diğer | 103.241 | 1 | %2 |
+| `.js` | kod | 77.648 | 181 | %2 |
+| `.dart` | kod | 68.693 | 538 | %1 |
+| `.css` | kod | 52.321 | 183 | %1 |
+| `.csv` | veri | 44.348 | 85 | %1 |
+| `.sh` | kod | 41.161 | 547 | %1 |
+| `(uzantısız)` | diğer | 23.751 | 3.819 | %0 |
+| `.scad` | diğer | 23.741 | 59 | %0 |
+| `.yaml` | veri | 21.239 | 303 | %0 |
+| `.html` | kod | 20.848 | 71 | %0 |
+| `.cpp` | kod | 14.571 | 203 | %0 |
+| `.tsv` | diğer | 11.976 | 8 | %0 |
+| `.astro` | kod | 11.344 | 77 | %0 |
+| `.svg` | veri | 10.572 | 2.490 | %0 |
 | `.jsx` | kod | 10.469 | 51 | %0 |
-| `.svg` | veri | 10.284 | 806 | %0 |
-| `.pbxproj` | veri | 8.523 | 13 | %0 |
-| `.mjs` | kod | 3.206 | 27 | %0 |
-| `.yml` | veri | 2.959 | 100 | %0 |
-| `.yaml` | veri | 2.945 | 149 | %0 |
+| `.pbxproj` | veri | 7.831 | 12 | %0 |
+| `.sql` | kod | 5.750 | 292 | %0 |
+| `.mjs` | kod | 4.468 | 37 | %0 |
 
 </details>
 <!-- ecosystem-stats:end -->
