@@ -67,54 +67,92 @@
 
 ### 🛠️ Tech Stack
 
+<!-- tech-stack:start -->
+
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=cpp,c,py,go,ts,dart,bash" alt="C++, C, Python, Go, TypeScript, Dart, Bash" />
+<p>
+<a href="https://isocpp.org" title="C++"><img src="assets/icons/cpp.svg" width="44" height="44" alt="C++" title="C++" /></a>
+<a href="https://en.cppreference.com/w/c" title="C"><img src="assets/icons/c.svg" width="44" height="44" alt="C" title="C" /></a>
+<a href="https://www.python.org" title="Python"><img src="assets/icons/python.svg" width="44" height="44" alt="Python" title="Python" /></a>
+<a href="https://go.dev" title="Go"><img src="assets/icons/go.svg" width="44" height="44" alt="Go" title="Go" /></a>
+<a href="https://www.typescriptlang.org" title="TypeScript"><img src="assets/icons/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript" /></a>
+<a href="https://dart.dev" title="Dart"><img src="assets/icons/dart.svg" width="44" height="44" alt="Dart" title="Dart" /></a>
+<a href="https://www.gnu.org/software/bash/" title="Bash"><img src="assets/icons/bash.svg" width="44" height="44" alt="Bash" title="Bash" /></a>
+</p>
 
 **AI · Computer Vision · Edge**
 
-<img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch, OpenCV" />
-
-[![NumPy](https://img.shields.io/badge/NumPy-1c1917?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org)
-[![YOLO](https://img.shields.io/badge/YOLO-1c1917?style=flat-square&logo=ultralytics&logoColor=white)](https://docs.ultralytics.com)
-[![TensorRT](https://img.shields.io/badge/TensorRT-1c1917?style=flat-square&logo=nvidia&logoColor=white)](https://developer.nvidia.com/tensorrt)
-[![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-1c1917?style=flat-square&logo=nvidia&logoColor=white)](https://developer.nvidia.com/embedded-computing)
-[![Ollama](https://img.shields.io/badge/Ollama-1c1917?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com)
-[![Claude Code + MCP](https://img.shields.io/badge/Claude%20Code%20%2B%20MCP-1c1917?style=flat-square&logo=claude&logoColor=white)](https://www.anthropic.com/claude-code)
+<p>
+<a href="https://pytorch.org" title="PyTorch"><img src="assets/icons/pytorch.svg" width="44" height="44" alt="PyTorch" title="PyTorch" /></a>
+<a href="https://opencv.org" title="OpenCV"><img src="assets/icons/opencv.svg" width="44" height="44" alt="OpenCV" title="OpenCV" /></a>
+<a href="https://numpy.org" title="NumPy"><img src="assets/icons/numpy.svg" width="44" height="44" alt="NumPy" title="NumPy" /></a>
+<a href="https://docs.ultralytics.com" title="YOLO (Ultralytics)"><img src="assets/icons/yolo.svg" width="44" height="44" alt="YOLO (Ultralytics)" title="YOLO (Ultralytics)" /></a>
+<a href="https://developer.nvidia.com/embedded-computing" title="NVIDIA Jetson · TensorRT"><img src="assets/icons/nvidia.svg" width="44" height="44" alt="NVIDIA Jetson · TensorRT" title="NVIDIA Jetson · TensorRT" /></a>
+<a href="https://ollama.com" title="Ollama"><img src="assets/icons/ollama.svg" width="44" height="44" alt="Ollama" title="Ollama" /></a>
+<a href="https://www.anthropic.com/claude-code" title="Claude Code"><img src="assets/icons/claude.svg" width="44" height="44" alt="Claude Code" title="Claude Code" /></a>
+<a href="https://modelcontextprotocol.io" title="Model Context Protocol"><img src="assets/icons/mcp.svg" width="44" height="44" alt="Model Context Protocol" title="Model Context Protocol" /></a>
+</p>
 
 **Web & Mobile**
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,astro,flutter" alt="React, Vite, Tailwind CSS, Astro, Flutter" />
+<p>
+<a href="https://react.dev" title="React"><img src="assets/icons/react.svg" width="44" height="44" alt="React" title="React" /></a>
+<a href="https://vite.dev" title="Vite"><img src="assets/icons/vite.svg" width="44" height="44" alt="Vite" title="Vite" /></a>
+<a href="https://tailwindcss.com" title="Tailwind CSS"><img src="assets/icons/tailwind.svg" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS" /></a>
+<a href="https://astro.build" title="Astro"><img src="assets/icons/astro.svg" width="44" height="44" alt="Astro" title="Astro" /></a>
+<a href="https://flutter.dev" title="Flutter"><img src="assets/icons/flutter.svg" width="44" height="44" alt="Flutter" title="Flutter" /></a>
+</p>
 
 **Backend & Data**
 
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite,redis" alt="FastAPI, PostgreSQL, SQLite, Redis" />
+<p>
+<a href="https://fastapi.tiangolo.com" title="FastAPI"><img src="assets/icons/fastapi.svg" width="44" height="44" alt="FastAPI" title="FastAPI" /></a>
+<a href="https://www.postgresql.org" title="PostgreSQL"><img src="assets/icons/postgres.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL" /></a>
+<a href="https://sqlite.org" title="SQLite"><img src="assets/icons/sqlite.svg" width="44" height="44" alt="SQLite" title="SQLite" /></a>
+<a href="https://redis.io" title="Redis"><img src="assets/icons/redis.svg" width="44" height="44" alt="Redis" title="Redis" /></a>
+</p>
 
 **Infra & Self-hosting**
 
-<img src="https://skillicons.dev/icons?i=docker,linux,raspberrypi,nginx,cloudflare,gitlab,githubactions" alt="Docker, Linux, Raspberry Pi, Nginx, Cloudflare, GitLab, GitHub Actions" />
+<p>
+<a href="https://www.docker.com" title="Docker"><img src="assets/icons/docker.svg" width="44" height="44" alt="Docker" title="Docker" /></a>
+<a href="https://kernel.org" title="Linux"><img src="assets/icons/linux.svg" width="44" height="44" alt="Linux" title="Linux" /></a>
+<a href="https://www.raspberrypi.com" title="Raspberry Pi"><img src="assets/icons/raspberrypi.svg" width="44" height="44" alt="Raspberry Pi" title="Raspberry Pi" /></a>
+<a href="https://nginx.org" title="Nginx"><img src="assets/icons/nginx.svg" width="44" height="44" alt="Nginx" title="Nginx" /></a>
+<a href="https://www.cloudflare.com" title="Cloudflare"><img src="assets/icons/cloudflare.svg" width="44" height="44" alt="Cloudflare" title="Cloudflare" /></a>
+<a href="https://about.gitlab.com" title="GitLab (self-hosted)"><img src="assets/icons/gitlab.svg" width="44" height="44" alt="GitLab (self-hosted)" title="GitLab (self-hosted)" /></a>
+<a href="https://github.com/features/actions" title="GitHub Actions"><img src="assets/icons/githubactions.svg" width="44" height="44" alt="GitHub Actions" title="GitHub Actions" /></a>
+</p>
 
 **Design & Making**
 
-[![pen.dev](https://img.shields.io/badge/pen.dev-open%20source-1c1917?style=flat-square&labelColor=0891b2)](https://pen.dev)
-[![SolidCraft](https://img.shields.io/badge/SolidCraft-parametric%20CAD-1c1917?style=flat-square&labelColor=0891b2)](https://solidcraft.io)
-[![OpenSCAD](https://img.shields.io/badge/OpenSCAD-1c1917?style=flat-square&logo=openscad&logoColor=white)](https://openscad.org)
-[![Fusion 360](https://img.shields.io/badge/Fusion%20360-1c1917?style=flat-square&logo=autodesk&logoColor=white)](https://www.autodesk.com/products/fusion-360)
-[![OrcaSlicer](https://img.shields.io/badge/OrcaSlicer-1c1917?style=flat-square)](https://www.orcaslicer.com)
-[![KiCad](https://img.shields.io/badge/KiCad-1c1917?style=flat-square&logo=kicad&logoColor=white)](https://www.kicad.org)
+<p>
+<a href="https://pen.dev" title="pen.dev (open source)"><img src="assets/icons/pen.svg" width="44" height="44" alt="pen.dev (open source)" title="pen.dev (open source)" /></a>
+<a href="https://solidcraft.io" title="SolidCraft (parametric CAD)"><img src="assets/icons/solidcraft.svg" width="44" height="44" alt="SolidCraft (parametric CAD)" title="SolidCraft (parametric CAD)" /></a>
+<a href="https://openscad.org" title="OpenSCAD"><img src="assets/icons/openscad.svg" width="44" height="44" alt="OpenSCAD" title="OpenSCAD" /></a>
+<a href="https://www.autodesk.com/products/fusion-360" title="Autodesk Fusion"><img src="assets/icons/fusion.svg" width="44" height="44" alt="Autodesk Fusion" title="Autodesk Fusion" /></a>
+<a href="https://www.orcaslicer.com" title="OrcaSlicer"><img src="assets/icons/orcaslicer.svg" width="44" height="44" alt="OrcaSlicer" title="OrcaSlicer" /></a>
+<a href="https://www.kicad.org" title="KiCad"><img src="assets/icons/kicad.svg" width="44" height="44" alt="KiCad" title="KiCad" /></a>
+</p>
 
 **Robotics & Hardware**
 
-<img src="https://skillicons.dev/icons?i=ros,arduino" alt="ROS, Arduino" />
-
-[![ESP32](https://img.shields.io/badge/ESP32-1c1917?style=flat-square&logo=espressif&logoColor=white)](https://www.espressif.com)
-![LiDAR / ToF](https://img.shields.io/badge/LiDAR%20%2F%20ToF-1c1917?style=flat-square)
+<p>
+<a href="https://www.ros.org" title="ROS 2"><img src="assets/icons/ros.svg" width="44" height="44" alt="ROS 2" title="ROS 2" /></a>
+<a href="https://www.arduino.cc" title="Arduino"><img src="assets/icons/arduino.svg" width="44" height="44" alt="Arduino" title="Arduino" /></a>
+<a href="https://www.espressif.com/en/products/socs/esp32" title="ESP32"><img src="assets/icons/esp32.svg" width="44" height="44" alt="ESP32" title="ESP32" /></a>
+<a href="https://en.wikipedia.org/wiki/Time-of-flight_camera" title="LiDAR &amp; ToF sensors"><img src="assets/icons/lidar.svg" width="44" height="44" alt="LiDAR &amp; ToF sensors" title="LiDAR &amp; ToF sensors" /></a>
+</p>
 
 **Knowledge**
 
-<img src="https://skillicons.dev/icons?i=obsidian" alt="Obsidian" />
+<p>
+<a href="https://obsidian.md" title="Obsidian"><img src="assets/icons/obsidian.svg" width="44" height="44" alt="Obsidian" title="Obsidian" /></a>
+<a href="https://mermaid.js.org" title="Mermaid"><img src="assets/icons/mermaid.svg" width="44" height="44" alt="Mermaid" title="Mermaid" /></a>
+</p>
 
-[![Mermaid](https://img.shields.io/badge/Mermaid-1c1917?style=flat-square&logo=mermaid&logoColor=white)](https://mermaid.js.org)
+<!-- tech-stack:end -->
 
 ---
 

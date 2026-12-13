@@ -1,0 +1,52 @@
+# Tech Stack ikon manifesti — scripts/build-icons.sh okur (docs/runbooks/profil-ikonlari.md).
+# Sütunlar TAB ile ayrılır: bölüm · dosya adı · ipucu (fare üstüne gelince) · link · kaynak
+# Kaynak biçimleri:
+#   skill:<id>              skillicons.dev'in hazır kutusu
+#   simple:<slug>:<renk>    simple-icons logosu koyu kutuda; renk hex (koyu marka renkleri okunmadığı için açık renk seçilir)
+#   image:<url>             sitenin kendi logosu (PNG/SVG), kutunun içine gömülür
+#   image-full:<url>        kendi kutusu olan logo, kutunun tamamını kaplar
+#   text:<satır>|<satır>    logosu olmayan araç için yazılı kutu
+# Satır sırası README'deki sıradır.
+Languages	cpp	C++	https://isocpp.org	skill:cpp
+Languages	c	C	https://en.cppreference.com/w/c	skill:c
+Languages	python	Python	https://www.python.org	skill:py
+Languages	go	Go	https://go.dev	skill:go
+Languages	typescript	TypeScript	https://www.typescriptlang.org	skill:ts
+Languages	dart	Dart	https://dart.dev	skill:dart
+Languages	bash	Bash	https://www.gnu.org/software/bash/	skill:bash
+AI · Computer Vision · Edge	pytorch	PyTorch	https://pytorch.org	skill:pytorch
+AI · Computer Vision · Edge	opencv	OpenCV	https://opencv.org	skill:opencv
+AI · Computer Vision · Edge	numpy	NumPy	https://numpy.org	simple:numpy:4dabcf
+AI · Computer Vision · Edge	yolo	YOLO (Ultralytics)	https://docs.ultralytics.com	simple:ultralytics:ffffff
+AI · Computer Vision · Edge	nvidia	NVIDIA Jetson · TensorRT	https://developer.nvidia.com/embedded-computing	simple:nvidia:76b900
+AI · Computer Vision · Edge	ollama	Ollama	https://ollama.com	simple:ollama:ffffff
+AI · Computer Vision · Edge	claude	Claude Code	https://www.anthropic.com/claude-code	simple:claude:d97757
+AI · Computer Vision · Edge	mcp	Model Context Protocol	https://modelcontextprotocol.io	simple:modelcontextprotocol:ffffff
+Web & Mobile	react	React	https://react.dev	skill:react
+Web & Mobile	vite	Vite	https://vite.dev	skill:vite
+Web & Mobile	tailwind	Tailwind CSS	https://tailwindcss.com	skill:tailwind
+Web & Mobile	astro	Astro	https://astro.build	skill:astro
+Web & Mobile	flutter	Flutter	https://flutter.dev	skill:flutter
+Backend & Data	fastapi	FastAPI	https://fastapi.tiangolo.com	skill:fastapi
+Backend & Data	postgres	PostgreSQL	https://www.postgresql.org	skill:postgres
+Backend & Data	sqlite	SQLite	https://sqlite.org	skill:sqlite
+Backend & Data	redis	Redis	https://redis.io	skill:redis
+Infra & Self-hosting	docker	Docker	https://www.docker.com	skill:docker
+Infra & Self-hosting	linux	Linux	https://kernel.org	skill:linux
+Infra & Self-hosting	raspberrypi	Raspberry Pi	https://www.raspberrypi.com	skill:raspberrypi
+Infra & Self-hosting	nginx	Nginx	https://nginx.org	skill:nginx
+Infra & Self-hosting	cloudflare	Cloudflare	https://www.cloudflare.com	skill:cloudflare
+Infra & Self-hosting	gitlab	GitLab (self-hosted)	https://about.gitlab.com	skill:gitlab
+Infra & Self-hosting	githubactions	GitHub Actions	https://github.com/features/actions	skill:githubactions
+Design & Making	pen	pen.dev (open source)	https://pen.dev	image:https://pen.dev/favicon.svg
+Design & Making	solidcraft	SolidCraft (parametric CAD)	https://solidcraft.io	image:https://solidcraft.io/favicon-192.png
+Design & Making	openscad	OpenSCAD	https://openscad.org	simple:openscad:f9d72c
+Design & Making	fusion	Autodesk Fusion	https://www.autodesk.com/products/fusion-360	simple:autodesk:ffffff
+Design & Making	orcaslicer	OrcaSlicer	https://www.orcaslicer.com	image-full:https://raw.githubusercontent.com/SoftFever/OrcaSlicer/main/resources/images/OrcaSlicer.svg
+Design & Making	kicad	KiCad	https://www.kicad.org	simple:kicad:6f8fff
+Robotics & Hardware	ros	ROS 2	https://www.ros.org	skill:ros
+Robotics & Hardware	arduino	Arduino	https://www.arduino.cc	skill:arduino
+Robotics & Hardware	esp32	ESP32	https://www.espressif.com/en/products/socs/esp32	simple:espressif:e7352c
+Robotics & Hardware	lidar	LiDAR & ToF sensors	https://en.wikipedia.org/wiki/Time-of-flight_camera	text:LiDAR|ToF
+Knowledge	obsidian	Obsidian	https://obsidian.md	skill:obsidian
+Knowledge	mermaid	Mermaid	https://mermaid.js.org	simple:mermaid:ff3670
