@@ -1,6 +1,6 @@
 <!--
   -- Author: Hakan CERAN
-  -- Updated: 2026
+  -- Updated: 2026-12
   -- Content: GitHub Profile Page
   -->
 
@@ -8,7 +8,6 @@
 
 [![Profile Views](https://komarev.com/ghpvc/?username=hakanceran64&label=Profile%20Views&color=0e75b6&style=flat)](https://hakanceran.com.tr)
 [![WakaTime](https://wakatime.com/badge/user/3c7a50f7-fbe6-44cd-bb8b-623bd7ce08b2.svg)](https://wakatime.com/@3c7a50f7-fbe6-44cd-bb8b-623bd7ce08b2)
-[![StackShare](https://img.shields.io/badge/tech-stack-0690fa.svg?style=flat)](https://stackshare.io/hakanceran/hakanceran)
 
 </div>
 
@@ -20,18 +19,21 @@
 
 **C++ & AI Software Developer** at Mavinci Bilişim Sanayi ve Ticaret A.Ş.
 
-- 🔭 Developing AI-powered systems focused on **Computer Vision** & **Edge AI**
-- 🎯 Working with YOLO-based object detection and real-time inference pipelines
+- 🔭 Building AI-powered systems focused on **Computer Vision** & **Edge AI**
+- 🎯 YOLO-based object detection and real-time inference on edge devices
+- 🤖 Orchestrating local and cloud LLM agents for everyday engineering work
+- 🧊 Designing parametric 3D parts with **SolidCraft** & OpenSCAD — and printing them
+- 🏠 Running a self-hosted homelab on Raspberry Pi
 - 🧑‍🏫 Mentoring AI/CV interns at **Mavinci Bilişim**
-- 👯 Open to collaborating on **Computer Vision** & deep learning projects
-- 💬 Ask me about **C++, Python, Go, or Computer Vision**
+- 👯 Open to collaborating on **Computer Vision**, **Edge AI** & robotics projects
+- 💬 Ask me about **C++, Python, Go, Computer Vision, Edge AI or 3D design**
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/hakanceran/)
 - 🌐 [hakanceran.com.tr](https://hakanceran.com.tr)
 
 <br>
 
-<a href="https://www.twitter.com/hakanceran64" target="_blank" rel="noreferrer">
-<img src="https://img.shields.io/twitter/follow/hakanceran64?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+<a href="https://x.com/hakanceran64" target="_blank" rel="noreferrer">
+<img src="https://img.shields.io/twitter/follow/hakanceran64?logo=x&label=Follow&style=for-the-badge&color=0891b2&labelColor=1c1917" alt="Follow on X" /></a>
 
 <a href="https://www.github.com/hakanceran64" target="_blank" rel="noreferrer">
 <img src="https://img.shields.io/github/followers/hakanceran64?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
@@ -45,8 +47,8 @@
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a>
   <a href="https://www.github.com/hakanceran64" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" width="32" height="32" /></a>
-  <a href="https://www.twitter.com/hakanceran64" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /></a>
+  <a href="https://x.com/hakanceran64" target="_blank" rel="noreferrer">
+    <img src="https://cdn.simpleicons.org/x/0891b2" width="32" height="32" alt="X" /></a>
   <a href="http://www.instagram.com/muhendis.okur" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /></a>
   <a href="http://hakanceran.medium.com" target="_blank" rel="noreferrer">
@@ -59,43 +61,72 @@
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /></a>
   <a href="https://www.dev.to/hakanceran" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" width="32" height="32" /></a>
-  <a href="https://discord.com/users/hakanceran#1544" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /></a>
-  <a href="https://www.facebook.com/hakanceran64" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /></a>
-  <a href="https://www.twitch.tv/hakanceran" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitch.svg" width="32" height="32" /></a>
-  <a href="https://www.behance.com/hakanceran" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/behance.svg" width="32" height="32" /></a>
 </p>
 
 ---
 
-### 🛠️ Skills & Technologies
+### 🛠️ Tech Stack
 
 **Languages**
-<p align="left">
-<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a>
-<a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" width="36" height="36" alt="Go" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a>
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a>
-</p>
 
-**AI / ML & Data**
-<p align="left">
-<a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="36" height="36" alt="PyTorch" /></a>
-<a href="https://www.tensorflow.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="36" height="36" alt="TensorFlow" /></a>
-<a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="36" height="36" alt="NumPy" /></a>
-<a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="36" height="36" alt="OpenCV" /></a>
-</p>
+<img src="https://skillicons.dev/icons?i=cpp,c,py,go,ts,dart,bash" alt="C++, C, Python, Go, TypeScript, Dart, Bash" />
 
-**Tools & Platforms**
-<p align="left">
-<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
-<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="36" height="36" alt="Docker" /></a>
-<a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="36" height="36" alt="Linux" /></a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-</p>
+**AI · Computer Vision · Edge**
+
+<img src="https://skillicons.dev/icons?i=pytorch,opencv" alt="PyTorch, OpenCV" />
+
+[![NumPy](https://img.shields.io/badge/NumPy-1c1917?style=flat-square&logo=numpy&logoColor=white)](https://numpy.org)
+[![YOLO](https://img.shields.io/badge/YOLO-1c1917?style=flat-square&logo=ultralytics&logoColor=white)](https://docs.ultralytics.com)
+[![TensorRT](https://img.shields.io/badge/TensorRT-1c1917?style=flat-square&logo=nvidia&logoColor=white)](https://developer.nvidia.com/tensorrt)
+[![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA%20Jetson-1c1917?style=flat-square&logo=nvidia&logoColor=white)](https://developer.nvidia.com/embedded-computing)
+[![Ollama](https://img.shields.io/badge/Ollama-1c1917?style=flat-square&logo=ollama&logoColor=white)](https://ollama.com)
+[![Claude Code + MCP](https://img.shields.io/badge/Claude%20Code%20%2B%20MCP-1c1917?style=flat-square&logo=claude&logoColor=white)](https://www.anthropic.com/claude-code)
+
+**Web & Mobile**
+
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,astro,flutter" alt="React, Vite, Tailwind CSS, Astro, Flutter" />
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite,redis" alt="FastAPI, PostgreSQL, SQLite, Redis" />
+
+**Infra & Self-hosting**
+
+<img src="https://skillicons.dev/icons?i=docker,linux,raspberrypi,nginx,cloudflare,gitlab,githubactions" alt="Docker, Linux, Raspberry Pi, Nginx, Cloudflare, GitLab, GitHub Actions" />
+
+**Design & Making**
+
+[![pen.dev](https://img.shields.io/badge/pen.dev-open%20source-1c1917?style=flat-square&labelColor=0891b2)](https://pen.dev)
+[![SolidCraft](https://img.shields.io/badge/SolidCraft-parametric%20CAD-1c1917?style=flat-square&labelColor=0891b2)](https://solidcraft.io)
+[![OpenSCAD](https://img.shields.io/badge/OpenSCAD-1c1917?style=flat-square&logo=openscad&logoColor=white)](https://openscad.org)
+[![Fusion 360](https://img.shields.io/badge/Fusion%20360-1c1917?style=flat-square&logo=autodesk&logoColor=white)](https://www.autodesk.com/products/fusion-360)
+[![OrcaSlicer](https://img.shields.io/badge/OrcaSlicer-1c1917?style=flat-square)](https://www.orcaslicer.com)
+[![KiCad](https://img.shields.io/badge/KiCad-1c1917?style=flat-square&logo=kicad&logoColor=white)](https://www.kicad.org)
+
+**Robotics & Hardware**
+
+<img src="https://skillicons.dev/icons?i=ros,arduino" alt="ROS, Arduino" />
+
+[![ESP32](https://img.shields.io/badge/ESP32-1c1917?style=flat-square&logo=espressif&logoColor=white)](https://www.espressif.com)
+![LiDAR / ToF](https://img.shields.io/badge/LiDAR%20%2F%20ToF-1c1917?style=flat-square)
+
+**Knowledge**
+
+<img src="https://skillicons.dev/icons?i=obsidian" alt="Obsidian" />
+
+[![Mermaid](https://img.shields.io/badge/Mermaid-1c1917?style=flat-square&logo=mermaid&logoColor=white)](https://mermaid.js.org)
+
+---
+
+### 🚧 What I'm Building
+
+> Most of these are private for now 🔒
+
+- 🗂️ **Personal productivity platform** — tasks, notes and projects across web, mobile and desktop
+- 🎓 **Learning platform** — practice-first study app for a software engineering curriculum
+- 👁️ **Edge AI / CV toolkit** — training and deploying object detection models
+- 🧠 **Local LLM orchestration** — routing everyday agent work to self-hosted models
+- 🧊 **Parametric 3D design library** — print-ready parts built with SolidCraft & OpenSCAD
 
 ---
 
