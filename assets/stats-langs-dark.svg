@@ -1,34 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
-  <text x="0" y="22" font-size="15" font-weight="600" fill="#e6edf3">Kod dilleri — satır sayısı</text>
-  <text x="0" y="40" font-size="11" fill="#7d8590">fork'lar ve upstream kopyaları hariç · kendi yazdığım 159 proje</text>
+  <text x="0" y="22" font-size="15" font-weight="600" fill="#e6edf3">Languages — lines of code</text>
+  <text x="0" y="40" font-size="11" fill="#7d8590">forks and upstream copies excluded · 159 projects of my own</text>
   <text x="0" y="66" font-size="12" fill="#e6edf3">go</text>
   <rect x="70" y="54" width="520" height="16" rx="3" fill="#00ADD8"/>
-  <text x="598" y="66" font-size="11" fill="#7d8590">187.184</text>
+  <text x="598" y="66" font-size="11" fill="#7d8590">187,184</text>
   <text x="0" y="96" font-size="12" fill="#e6edf3">ts</text>
   <rect x="70" y="84" width="479" height="16" rx="3" fill="#3178c6"/>
-  <text x="557" y="96" font-size="11" fill="#7d8590">172.706</text>
+  <text x="557" y="96" font-size="11" fill="#7d8590">172,706</text>
   <text x="0" y="126" font-size="12" fill="#e6edf3">py</text>
   <rect x="70" y="114" width="468" height="16" rx="3" fill="#3572A5"/>
-  <text x="546" y="126" font-size="11" fill="#7d8590">168.807</text>
+  <text x="546" y="126" font-size="11" fill="#7d8590">168,807</text>
   <text x="0" y="156" font-size="12" fill="#e6edf3">tsx</text>
   <rect x="70" y="144" width="409" height="16" rx="3" fill="#3178c6"/>
-  <text x="487" y="156" font-size="11" fill="#7d8590">147.340</text>
+  <text x="487" y="156" font-size="11" fill="#7d8590">147,340</text>
   <text x="0" y="186" font-size="12" fill="#e6edf3">js</text>
   <rect x="70" y="174" width="215" height="16" rx="3" fill="#f1e05a"/>
-  <text x="293" y="186" font-size="11" fill="#7d8590">77.648</text>
+  <text x="293" y="186" font-size="11" fill="#7d8590">77,648</text>
   <text x="0" y="216" font-size="12" fill="#e6edf3">dart</text>
   <rect x="70" y="204" width="190" height="16" rx="3" fill="#00B4AB"/>
-  <text x="268" y="216" font-size="11" fill="#7d8590">68.693</text>
+  <text x="268" y="216" font-size="11" fill="#7d8590">68,693</text>
   <text x="0" y="246" font-size="12" fill="#e6edf3">css</text>
   <rect x="70" y="234" width="145" height="16" rx="3" fill="#563d7c"/>
-  <text x="223" y="246" font-size="11" fill="#7d8590">52.321</text>
+  <text x="223" y="246" font-size="11" fill="#7d8590">52,321</text>
   <text x="0" y="276" font-size="12" fill="#e6edf3">sh</text>
   <rect x="70" y="264" width="114" height="16" rx="3" fill="#89e051"/>
-  <text x="192" y="276" font-size="11" fill="#7d8590">41.161</text>
+  <text x="192" y="276" font-size="11" fill="#7d8590">41,161</text>
   <text x="0" y="306" font-size="12" fill="#e6edf3">html</text>
   <rect x="70" y="294" width="57" height="16" rx="3" fill="#e34c26"/>
-  <text x="135" y="306" font-size="11" fill="#7d8590">20.848</text>
+  <text x="135" y="306" font-size="11" fill="#7d8590">20,848</text>
   <text x="0" y="336" font-size="12" fill="#e6edf3">cpp</text>
   <rect x="70" y="324" width="40" height="16" rx="3" fill="#f34b7d"/>
-  <text x="118" y="336" font-size="11" fill="#7d8590">14.571</text>
+  <text x="118" y="336" font-size="11" fill="#7d8590">14,571</text>
 </svg>

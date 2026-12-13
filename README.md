@@ -146,56 +146,56 @@
 
 [![roadmap.sh](https://api.roadmap.sh/v1-badge/wide/64b6dc78f24f2540481191f0?variant=dark)](https://roadmap.sh/befriend?u=64b6dc78f24f2540481191f0)
 
-## 📊 Kod İstatistikleri
+### 📈 Code Stats
 
 <!-- ecosystem-stats:start -->
-> Kaynak: `ceran-loc 1.3.0` · git (`.gitignore` uygulandı) · 2026-12-13
-> Kapsam: **159 proje** — fork'lar ve upstream kopyaları sayılmaz, yalnız kendi yazdığım kod.
+> Source: `ceran-loc 1.3.0` · git (`.gitignore` applied) · 2026-12-13
+> Scope: **159 projects** — forks and upstream copies excluded, only code I wrote.
 
-| Proje | Dosya | Kod | Yorum | Boş | Toplam |
+| Projects | Files | Code | Comments | Blank | Total |
 |---:|---:|---:|---:|---:|---:|
-| **159** | 69.018 | **3.861.955** | 143.685 | 635.060 | 4.640.700 |
+| **159** | 69,017 | **3,758,718** | 143,685 | 635,062 | 4,537,465 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-split-dark.svg">
-  <img alt="Satırların dağılımı" src="assets/stats-split-light.svg" width="100%">
+  <img alt="Line distribution" src="assets/stats-split-light.svg" width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-langs-dark.svg">
-  <img alt="Kod dilleri" src="assets/stats-langs-light.svg" width="100%">
+  <img alt="Languages" src="assets/stats-langs-light.svg" width="100%">
 </picture>
 
 <details>
-<summary><b>Dosya türü bazlı tam döküm</b></summary>
+<summary><b>Full breakdown by file type</b></summary>
 
-| Tür | Kategori | Satır | Dosya | Pay |
+| Type | Category | Lines | Files | Share |
 |---|---|---:|---:|---:|
-| `.md` | doküman | 1.452.724 | 10.399 | %37 |
-| `.txt` | doküman | 627.516 | 40.226 | %16 |
-| `.json` | veri | 500.630 | 2.128 | %12 |
-| `.go` | kod | 187.184 | 1.181 | %4 |
-| `.ts` | kod | 172.706 | 2.080 | %4 |
-| `.py` | kod | 168.807 | 1.163 | %4 |
-| `.tsx` | kod | 147.340 | 1.154 | %3 |
-| `.pen` | diğer | 103.241 | 1 | %2 |
-| `.js` | kod | 77.648 | 181 | %2 |
-| `.dart` | kod | 68.693 | 538 | %1 |
-| `.css` | kod | 52.321 | 183 | %1 |
-| `.csv` | veri | 44.348 | 85 | %1 |
-| `.sh` | kod | 41.161 | 547 | %1 |
-| `(uzantısız)` | diğer | 23.751 | 3.819 | %0 |
-| `.scad` | diğer | 23.741 | 59 | %0 |
-| `.yaml` | veri | 21.239 | 303 | %0 |
-| `.html` | kod | 20.848 | 71 | %0 |
-| `.cpp` | kod | 14.571 | 203 | %0 |
-| `.tsv` | diğer | 11.976 | 8 | %0 |
-| `.astro` | kod | 11.344 | 77 | %0 |
-| `.svg` | veri | 10.572 | 2.490 | %0 |
-| `.jsx` | kod | 10.469 | 51 | %0 |
-| `.pbxproj` | veri | 7.831 | 12 | %0 |
-| `.sql` | kod | 5.750 | 292 | %0 |
-| `.mjs` | kod | 4.468 | 37 | %0 |
+| `.md` | docs | 1,452,728 | 10,399 | 38% |
+| `.txt` | docs | 627,516 | 40,226 | 16% |
+| `.json` | data | 500,630 | 2,128 | 13% |
+| `.go` | code | 187,184 | 1,181 | 4% |
+| `.ts` | code | 172,706 | 2,080 | 4% |
+| `.py` | code | 168,807 | 1,163 | 4% |
+| `.tsx` | code | 147,340 | 1,154 | 3% |
+| `.js` | code | 77,648 | 181 | 2% |
+| `.dart` | code | 68,693 | 538 | 1% |
+| `.css` | code | 52,321 | 183 | 1% |
+| `.csv` | data | 44,348 | 85 | 1% |
+| `.sh` | code | 41,161 | 547 | 1% |
+| `(uzantısız)` | other | 23,751 | 3,819 | 0% |
+| `.scad` | other | 23,741 | 59 | 0% |
+| `.yaml` | data | 21,239 | 303 | 0% |
+| `.html` | code | 20,848 | 71 | 0% |
+| `.cpp` | code | 14,571 | 203 | 0% |
+| `.tsv` | other | 11,976 | 8 | 0% |
+| `.astro` | code | 11,344 | 77 | 0% |
+| `.svg` | data | 10,572 | 2,490 | 0% |
+| `.jsx` | code | 10,469 | 51 | 0% |
+| `.pbxproj` | data | 7,831 | 12 | 0% |
+| `.sql` | code | 5,750 | 292 | 0% |
+| `.mjs` | code | 4,468 | 37 | 0% |
+| `.snap` | other | 4,417 | 2 | 0% |
 
 </details>
 <!-- ecosystem-stats:end -->
